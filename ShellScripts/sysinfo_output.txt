@@ -1,0 +1,24 @@
+============================================================
+SYSTEM INFORMATION REPORT
+Name: Bhupender Saini | Roll Number: 2601730157
+Date: Fri Dec  4 21:46:06 IST 2026
+============================================================
+
+--- CPU Information ---
+CPU Model : Intel(R) Core(TM) i7-14650HX
+CPU Cores : 16
+
+--- Memory Usage ---
+Total Memory: 15.71 GB
+Used Memory : 10.64 GB
+
+--- Top 3 Processes by CPU Usage ---
+Name              Id CPU_Sec
+----              -- -------
+brave           9196  343.23
+brave          13620  158.03
+msedgewebview2  3716  126.86
+
+============================================================
+Report generated successfully.
+============================================================
