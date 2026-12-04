@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhupender Saini | Developer Portfolio</title>
+  <style>
+    :root {
+      --bg-color: #0f172a;
+      --card-bg: #1e293b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --border: #334155;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border-bottom: 1px solid var(--border);
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: var(--text-main);
+    }
+    header p {
+      margin: 10px 0 0;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+    section {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+    h2 {
+      color: var(--accent);
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 8px;
+      margin-top: 0;
+      font-size: 1.4rem;
+    }
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 1rem;
+    }
+    .skill-badge {
+      background-color: #0f172a;
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .project-card {
+      background-color: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-top: 1rem;
+    }
+    .project-card h3 {
+      margin-top: 0;
+      color: var(--text-main);
+    }
+    .btn {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #0f172a;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 10px;
+      transition: background 0.2s;
+    }
+    .btn:hover {
+      background-color: var(--accent-hover);
+    }
+    .contact-links {
+      display: flex;
+      gap: 15px;
+      margin-top: 1rem;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bhupender Saini</h1>
+    <p>B.Tech CSE (AI/ML) | KR Mangalam University | Batch 2026</p>
+  </header>
+
+  <div class="container">
+    <section>
+      <h2>About Me</h2>
+      <p>I am a first-year B.Tech Computer Science and Engineering (AI/ML) student at KR Mangalam University. Passionate about software development, system automation, Linux workflows, and artificial intelligence.</p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <span class="skill-badge">Python</span>
+        <span class="skill-badge">HTML5</span>
+        <span class="skill-badge">CSS3</span>
+        <span class="skill-badge">Bash / Shell Scripting</span>
+        <span class="skill-badge">Git & GitHub</span>
+        <span class="skill-badge">REST APIs & JSON</span>
+        <span class="skill-badge">VS Code</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="project-card">
+        <h3>DeveloperPortfolio</h3>
+        <p>An academic technical portfolio featuring system profiling, automated shell scripts for backups and diagnostics, REST API data extraction, a technical resume, and a personalized learning roadmap.</p>
+        <a href="https://github.com/bhupi57-del/DeveloperPortfolio" class="btn" target="_blank">View on GitHub</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Feel free to connect with me via my professional profiles:</p>
+      <div class="contact-links">
+        <a href="https://github.com/bhupi57-del" class="btn" target="_blank">GitHub Profile</a>
+        <a href="https://www.linkedin.com/in/bhupender-saini" class="btn" target="_blank">LinkedIn Profile</a>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Bhupender Saini. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
