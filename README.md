@@ -1,30 +1,26 @@
-# DeveloperPortfolio
+# Developer Portfolio & Automated Systems Hub
 
-My Developer Portfolio – B.Tech CSE AI/ML
+## Personal Overview
+* **Developer:** Bhupender Saini
+* **Program:** B.Tech Computer Science and Engineering (AI/ML)
+* **Institution:** KR Mangalam University
+* **Student Identifier:** 2601730157
 
-## About Me
-I am a B.Tech CSE AI/ML student at KR Mangalam University.
+## Project Overview
+This repository serves as a centralized workstation hosting Linux system diagnostic modules, automated shell archiving utilities, REST API integration scripts, and a fully responsive personal developer showcase deployed via GitHub Pages.
 
-## Portfolio Sections
-1. Linux Commands & Documentation
-2. Shell Scripting & Automation
-3. GitHub & API Interaction
-4. Developer Portfolio & Career Roadmap
+## Repository Directory Layout
+* `Linux/` — System hardware specifications profiling and terminal command execution logs.
+* `Shellscripts/` — Automated shell scripts (`sysinfo.sh` and `backup.sh`) designed for system monitoring and compressed archive creation with activity logging.
+* `API/` — Data extraction scripts and stored JSON responses fetched from public REST endpoints.
+* `Portfolio/` — Source assets, generated technical resume PDF (`resume.pdf`), and documentation screenshots.
 
-## Technical Skills
-- Python
-- HTML
-- CSS
-- Git
-- GitHub
+## Core Technical Competencies
+* **Programming Languages:** Python, Bash Scripting
+* **Web Standards:** HTML5, CSS3, JSON
+* **Development Toolchain:** Git, GitHub Version Control, Git Bash, Visual Studio Code
 
-## Tools
-- Visual Studio Code
-- Git Bash
-
-## Profiles
-- Live Portfolio Website: https://bhupi57-del.github.io/DeveloperPortfolio
-- GitHub Repository: https://github.com/bhupi57-del/DeveloperPortfolio
-
-## Projects
-- DeveloperPortfolio: Academic technical portfolio.
+## Verified Professional Profiles
+* **GitHub Repository:** [https://github.com/bhupi57-del/DeveloperPortfolio](https://github.com/bhupi57-del/DeveloperPortfolio)
+* **Live Portfolio Website:** [https://bhupi57-del.github.io/DeveloperPortfolio](https://bhupi57-del.github.io/DeveloperPortfolio)
+* **LinkedIn Profile:** [https://www.linkedin.com/in/bhupender-saini-074a5b430](https://www.linkedin.com/in/bhupender-saini-074a5b430)
