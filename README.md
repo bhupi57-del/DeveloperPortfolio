@@ -23,8 +23,8 @@ I am a B.Tech CSE AI/ML student at KR Mangalam University.
 - Git Bash
 
 ## Profiles
-- GitHub: https://github.com/bhupi57-del
-- LinkedIn: Add your LinkedIn URL
+Live Portfolio Website: https://bhupi57-del.github.io/DeveloperPortfolio
+GitHub Repository: https://github.com/bhupi57-del/DeveloperPortfolio
 
 ## Projects
 - DeveloperPortfolio: Academic technical portfolio.
