@@ -1,0 +1,80 @@
+=== 1. ls -la ~ ===
+total 30545
+drwxr-xr-x 1 Bhupender 197121        0 Dec  4 21:41 ./
+drwxr-xr-x 1 Bhupender 197121        0 Nov  9 11:45 ../
+drwxr-xr-x 1 Bhupender 197121        0 Nov 23 13:51 .arduinoIDE/
+-rw-r--r-- 1 Bhupender 197121    15673 Nov 29 20:51 .bash_history
+drwxr-xr-x 1 Bhupender 197121        0 Nov 27 11:53 .copilot/
+-rw-r--r-- 1 Bhupender 197121       53 Dec  3 12:49 .git-for-windows-updater
+-rw-r--r-- 1 Bhupender 197121       89 Dec  4 12:18 .gitconfig
+-rw-r--r-- 1 Bhupender 197121       26 Dec  4 21:41 .lesshst
+drwxr-xr-x 1 Bhupender 197121        0 Nov 13 11:08 .local/
+-rw-r--r-- 1 Bhupender 197121        0 Nov 19 21:21 .minttyrc
+drwxr-xr-x 1 Bhupender 197121        0 Nov 29 21:14 .vscode/
+drwxr-xr-x 1 Bhupender 197121        0 Nov 11 11:36 .vscode-shared/
+drwxr-xr-x 1 Bhupender 197121        0 Nov  7 08:21 AppData/
+lrwxrwxrwx 1 Bhupender 197121       34 Nov  7 08:21 Application Data -> /c/Users/Bhupender/AppData/Roaming/
+drwxr-xr-x 1 Bhupender 197121        0 Dec  4 06:13 Bhupender/
+drwxr-xr-x 1 Bhupender 197121        0 Dec  4 06:13 Capstone/
+drwxr-xr-x 1 Bhupender 197121        0 Nov  7 08:21 Contacts/
+lrwxrwxrwx 1 Bhupender 197121       62 Nov  7 08:21 Cookies -> /c/Users/Bhupender/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 Bhupender 197121        0 Dec  4 21:00 DeveloperPortfolio/
+drwxr-xr-x 1 Bhupender 197121        0 Nov 17 11:46 Documents/
+drwxr-xr-x 1 Bhupender 197121        0 Dec  4 15:21 Downloads/
+drwxr-xr-x 1 Bhupender 197121        0 Nov  7 08:21 Favorites/
+drwxr-xr-x 1 Bhupender 197121        0 Nov  7 08:21 Links/
+lrwxrwxrwx 1 Bhupender 197121       32 Nov  7 08:21 Local Settings -> /c/Users/Bhupender/AppData/Local/
+drwxr-xr-x 1 Bhupender 197121        0 Nov  7 08:21 Music/
+lrwxrwxrwx 1 Bhupender 197121       28 Nov  7 08:21 My Documents -> /c/Users/Bhupender/Documents/
+-rw-r--r-- 1 Bhupender 197121 18087936 Dec  4 13:30 NTUSER.DAT
+-rw-r--r-- 1 Bhupender 197121  1048576 Dec  4 20:52 NTUSER.DAT{2a90553c-7eec-11f1-94a9-94974f21020a}.TxR.0.regtrans-ms
+-rw-r--r-- 1 Bhupender 197121  1048576 Dec  4 20:06 NTUSER.DAT{2a90553c-7eec-11f1-94a9-94974f21020a}.TxR.1.regtrans-ms
+-rw-r--r-- 1 Bhupender 197121  1048576 Dec  4 20:06 NTUSER.DAT{2a90553c-7eec-11f1-94a9-94974f21020a}.TxR.2.regtrans-ms
+-rw-r--r-- 1 Bhupender 197121    65536 Dec  4 20:52 NTUSER.DAT{2a90553c-7eec-11f1-94a9-94974f21020a}.TxR.blf
+-rw-r--r-- 1 Bhupender 197121    65536 Nov  7 08:21 NTUSER.DAT{2a90553d-7eec-11f1-94a9-94974f21020a}.TM.blf
+-rw-r--r-- 1 Bhupender 197121   524288 Nov  7 08:21 NTUSER.DAT{2a90553d-7eec-11f1-94a9-94974f21020a}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 Bhupender 197121   524288 Nov  7 08:21 NTUSER.DAT{2a90553d-7eec-11f1-94a9-94974f21020a}.TMContainer00000000000000000002.regtrans-ms
+lrwxrwxrwx 1 Bhupender 197121       70 Nov  7 08:21 NetHood -> /c/Users/Bhupender/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 Bhupender 197121        0 Dec  4 20:06 OneDrive/
+drwxr-xr-x 1 Bhupender 197121        0 Nov 17 20:56 Pictures/
+lrwxrwxrwx 1 Bhupender 197121       70 Nov  7 08:21 PrintHood -> /c/Users/Bhupender/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+lrwxrwxrwx 1 Bhupender 197121       59 Nov  7 08:21 Recent -> /c/Users/Bhupender/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 Bhupender 197121        0 Nov  7 08:21 Saved Games/
+drwxr-xr-x 1 Bhupender 197121        0 Nov  9 11:45 Searches/
+lrwxrwxrwx 1 Bhupender 197121       59 Nov  7 08:21 SendTo -> /c/Users/Bhupender/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 Bhupender 197121       63 Nov  7 08:21 Start Menu -> /c/Users/Bhupender/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 Bhupender 197121       62 Nov  7 08:21 Templates -> /c/Users/Bhupender/AppData/Roaming/Microsoft/Windows/Templates/
+-rwxr-xr-x 1 Bhupender 197121      420 Nov 11 23:41 This PC - Shortcut.lnk*
+drwxr-xr-x 1 Bhupender 197121        0 Nov 12 14:39 Videos/
+drwxr-xr-x 1 Bhupender 197121        0 Nov 12 14:39 ansel/
+drwxr-xr-x 1 Bhupender 197121        0 Nov 17 10:34 cse103_lab/
+drwxr-xr-x 1 Bhupender 197121        0 Nov 29 12:43 docs/
+-rw-r--r-- 1 Bhupender 197121  4194304 Nov  7 08:21 ntuser.dat.LOG1
+-rw-r--r-- 1 Bhupender 197121  4552704 Nov  7 08:21 ntuser.dat.LOG2
+-rw-r--r-- 1 Bhupender 197121       20 Nov  7 08:21 ntuser.ini
+drwxr-xr-x 1 Bhupender 197121        0 Nov 29 12:43 src/
+drwxr-xr-x 1 Bhupender 197121        0 Nov 29 12:43 tests/
+
+=== 2. ps -W | head -10 (Windows/Git Bash process list) ===
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+  4194308       0       0          4  ?              0 20:06:02 System
+  4194640       0       0        336  ?              0 20:06:02 *** unknown ***
+  4194680       0       0        376  ?              0 20:06:02 Registry
+  4195496       0       0       1192  ?              0 20:06:02 C:\Windows\System32\smss.exe
+  4196028       0       0       1724  ?              0 20:06:02 C:\Windows\System32\csrss.exe
+  4196140       0       0       1836  ?              0 20:06:02 C:\Windows\System32\csrss.exe
+  4196148       0       0       1844  ?              0 20:06:02 C:\Windows\System32\wininit.exe
+  4196216       0       0       1912  ?              0 20:06:02 C:\Windows\System32\services.exe
+  4196236       0       0       1932  ?              0 20:06:02 C:\Windows\System32\LsaIso.exe
+
+=== 3. df -h ===
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  475G  256G  220G  54% /
+
+=== 4. Memory Usage (Windows/Git Bash equivalent of free -h) ===
+
+Total_GB Free_GB Used_GB
+-------- ------- -------
+   15.71    4.93   10.79
+
+
