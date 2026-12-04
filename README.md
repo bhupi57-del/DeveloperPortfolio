@@ -1,2 +1,30 @@
 # DeveloperPortfolio
-My Developer Portfolio – CSE AI/ML
+
+My Developer Portfolio – B.Tech CSE AI/ML
+
+## About Me
+I am a B.Tech CSE AI/ML student at KR Mangalam University.
+
+## Portfolio Sections
+1. Linux Commands & Documentation
+2. Shell Scripting & Automation
+3. GitHub & API Interaction
+4. Developer Portfolio & Career Roadmap
+
+## Technical Skills
+- Python
+- HTML
+- CSS
+- Git
+- GitHub
+
+## Tools
+- Visual Studio Code
+- Git Bash
+
+## Profiles
+- GitHub: https://github.com/bhupi57-del
+- LinkedIn: Add your LinkedIn URL
+
+## Projects
+- DeveloperPortfolio: Academic technical portfolio.
